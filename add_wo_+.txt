@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int a , b;
+    scanf("%d\n", &a);
+    scanf("%d\n", &b);
+
+    while (b > 0) {
+        a++;
+        b--;
+    }
+
+    printf("%d\n", a);
+
+    getchar();
+    return 0;
+}
