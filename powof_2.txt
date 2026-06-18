@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int isPowerOfTwo(int n) {
+    if (n <= 0) {
+        return 0; 
+    }
+    
+    if ((n & (n - 1)) == 0) {
+        return 1; 
+    } else {
+        return 0; 
+    }
+}
+
+int main() {
+    int num = 8;
+    
+    if (isPowerOfTwo(num)) {
+        printf("Yes\n");
+    } else {
+        printf("No\n");
+    }
+    
+    return 0;
+}
